@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Exames e hábitos da demo do ARA 521">
+<rect width="820" height="460" fill="#f7f1de"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#274156">ARA 521 — Saúde Pessoal</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#5a6b7a">Posição de cada exame na faixa informada · dados fictícios da demo</text>
+<text x="40" y="121" font-family="Georgia,serif" font-size="15" fill="#274156">Glicemia em jejum</text>
+<rect x="300" y="109" width="420" height="14" rx="7" fill="#dfe8d8"/>
+<circle cx="705" cy="116" r="10" fill="#2e7d5b"/>
+<text x="735" y="121" font-family="Georgia,serif" font-size="13" fill="#2e7d5b">dentro</text>
+<text x="40" y="165" font-family="Georgia,serif" font-size="15" fill="#274156">Colesterol LDL</text>
+<rect x="300" y="153" width="420" height="14" rx="7" fill="#dfe8d8"/>
+<circle cx="720" cy="160" r="10" fill="#b03a2e"/>
+<text x="735" y="165" font-family="Georgia,serif" font-size="13" fill="#b03a2e">acima</text>
+<text x="40" y="209" font-family="Georgia,serif" font-size="15" fill="#274156">Vitamina D</text>
+<rect x="300" y="197" width="420" height="14" rx="7" fill="#dfe8d8"/>
+<circle cx="300" cy="204" r="10" fill="#b03a2e"/>
+<text x="735" y="209" font-family="Georgia,serif" font-size="13" fill="#b03a2e">abaixo</text>
+<text x="40" y="253" font-family="Georgia,serif" font-size="15" fill="#274156">Hemoglobina</text>
+<rect x="300" y="241" width="420" height="14" rx="7" fill="#dfe8d8"/>
+<circle cx="531" cy="248" r="10" fill="#2e7d5b"/>
+<text x="735" y="253" font-family="Georgia,serif" font-size="13" fill="#2e7d5b">dentro</text>
+<text x="40" y="306" font-family="Georgia,serif" font-size="17" fill="#274156">Adesão aos hábitos (semana da demo)</text>
+<text x="40" y="338" font-family="Georgia,serif" font-size="15" fill="#274156">Caminhada 30 min</text>
+<rect x="300" y="324" width="420" height="16" rx="4" fill="#e7ddc4"/>
+<rect x="300" y="324" width="299" height="16" rx="4" fill="#38618c"/>
+<text x="735" y="338" font-family="Georgia,serif" font-size="13" fill="#274156">71.4%</text>
+<text x="40" y="372" font-family="Georgia,serif" font-size="15" fill="#274156">Dormir antes das 23h</text>
+<rect x="300" y="358" width="420" height="16" rx="4" fill="#e7ddc4"/>
+<rect x="300" y="358" width="359" height="16" rx="4" fill="#38618c"/>
+<text x="735" y="372" font-family="Georgia,serif" font-size="13" fill="#274156">85.7%</text>
+<text x="40" y="406" font-family="Georgia,serif" font-size="15" fill="#274156">Beber 2 L de água</text>
+<rect x="300" y="392" width="420" height="16" rx="4" fill="#e7ddc4"/>
+<rect x="300" y="392" width="299" height="16" rx="4" fill="#38618c"/>
+<text x="735" y="406" font-family="Georgia,serif" font-size="13" fill="#274156">71.4%</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#8a7a5c">Não substitui médico. Gráfico gerado pelo próprio ARA 521 (comando grafico).</text>
+</svg>
